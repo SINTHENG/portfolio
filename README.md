@@ -19,4 +19,4 @@ npm run build    # production build in dist/
 
 ## Deploy
 
-Upload the `dist/` folder to Netlify, Vercel or GitHub Pages after `npm run build`.
+(https://simsintheng-portfolio.vercel.app)
